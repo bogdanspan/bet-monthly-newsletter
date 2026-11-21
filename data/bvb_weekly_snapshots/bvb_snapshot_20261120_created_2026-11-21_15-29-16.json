@@ -1,0 +1,391 @@
+{
+  "source": "BVB HistoricalTradingInfo CSV",
+  "sourceUrl": "https://bvb.ro/TradingAndStatistics/Trading/HistoricalTradingInfo.ashx?day=20261120&type=s&filetype=csv&lang=en",
+  "sourceDay": "20261120",
+  "createdAt": "2026-11-21T15:29:16.196Z",
+  "insecureSslFallback": false,
+  "rowCount": 160,
+  "betRowCount": 20,
+  "instruments": [
+    {
+      "symbol": "ATB",
+      "name": "ANTIBIOTICE S.A.",
+      "market": "REGS",
+      "close": 1.862,
+      "refPrice": 1.884,
+      "volume": 41337,
+      "value": 77118.472
+    },
+    {
+      "symbol": "AQ",
+      "name": "AQUILA PART PROD COM",
+      "market": "REGS",
+      "close": 1.52,
+      "refPrice": 1.565,
+      "volume": 25876,
+      "value": 39882.39
+    },
+    {
+      "symbol": "TLV",
+      "name": "BANCA TRANSILVANIA S.A.",
+      "market": "REGS",
+      "close": 36.9,
+      "refPrice": 37.02,
+      "volume": 315302,
+      "value": 11566383.54
+    },
+    {
+      "symbol": "BRD",
+      "name": "BRD - GROUPE SOCIETE GENERALE S.A.",
+      "market": "REGS",
+      "close": 31.2,
+      "refPrice": 31.9,
+      "volume": 25726,
+      "value": 812955.2
+    },
+    {
+      "symbol": "TEL",
+      "name": "C.N.T.E.E. TRANSELECTRICA",
+      "market": "REGS",
+      "close": 99.4,
+      "refPrice": 100,
+      "volume": 2450,
+      "value": 243940.7
+    },
+    {
+      "symbol": "CFH",
+      "name": "CRIS-TIM FAMILY HOLDING",
+      "market": "REGS",
+      "close": 45,
+      "refPrice": 45.8,
+      "volume": 8881,
+      "value": 404025.5
+    },
+    {
+      "symbol": "DIGI",
+      "name": "Digi Communications N.V.",
+      "market": "REGS",
+      "close": 58.5,
+      "refPrice": 60,
+      "volume": 12788,
+      "value": 753196.7
+    },
+    {
+      "symbol": "FP",
+      "name": "FONDUL PROPRIETATEA",
+      "market": "REGS",
+      "close": 0.565,
+      "refPrice": 0.569,
+      "volume": 589130,
+      "value": 333947.618
+    },
+    {
+      "symbol": "M",
+      "name": "MedLife S.A.",
+      "market": "REGS",
+      "close": 9.56,
+      "refPrice": 9.76,
+      "volume": 103121,
+      "value": 999255.96
+    },
+    {
+      "symbol": "SNP",
+      "name": "OMV PETROM S.A.",
+      "market": "REGS",
+      "close": 1.308,
+      "refPrice": 1.321,
+      "volume": 3290736,
+      "value": 4302843.362
+    },
+    {
+      "symbol": "ONE",
+      "name": "ONE UNITED PROPERTIES",
+      "market": "REGS",
+      "close": 33.3,
+      "refPrice": 33.75,
+      "volume": 7593,
+      "value": 254010.5
+    },
+    {
+      "symbol": "PE",
+      "name": "Premier Energy PLC",
+      "market": "REGS",
+      "close": 54.2,
+      "refPrice": 55,
+      "volume": 24957,
+      "value": 1354221.2
+    },
+    {
+      "symbol": "SNN",
+      "name": "S.N. NUCLEARELECTRICA S.A.",
+      "market": "REGS",
+      "close": 59,
+      "refPrice": 59.7,
+      "volume": 14799,
+      "value": 874811.2
+    },
+    {
+      "symbol": "SNG",
+      "name": "S.N.G.N. ROMGAZ S.A.",
+      "market": "REGS",
+      "close": 17.36,
+      "refPrice": 17.6,
+      "volume": 116212,
+      "value": 2026580.98
+    },
+    {
+      "symbol": "TGN",
+      "name": "S.N.T.G.N. TRANSGAZ S.A.",
+      "market": "REGS",
+      "close": 85.5,
+      "refPrice": 86.6,
+      "volume": 7152,
+      "value": 614226.1
+    },
+    {
+      "symbol": "H2O",
+      "name": "S.P.E.E.H. HIDROELECTRICA S.A.",
+      "market": "REGS",
+      "close": 187.8,
+      "refPrice": 188.2,
+      "volume": 10953,
+      "value": 2046463.6
+    },
+    {
+      "symbol": "EL",
+      "name": "SOCIETATEA ENERGETICA ELECTRICA S.A.",
+      "market": "REGS",
+      "close": 51,
+      "refPrice": 52,
+      "volume": 52908,
+      "value": 2749830.8
+    },
+    {
+      "symbol": "SFG",
+      "name": "Sphera Franchise Group",
+      "market": "REGS",
+      "close": 32.9,
+      "refPrice": 32.1,
+      "volume": 15793,
+      "value": 506512.8
+    },
+    {
+      "symbol": "TRP",
+      "name": "TERAPLAST SA",
+      "market": "REGS",
+      "close": 0.377,
+      "refPrice": 0.3785,
+      "volume": 82671,
+      "value": 31261.436
+    },
+    {
+      "symbol": "TTS",
+      "name": "TTS (TRANSPORT TRADE SERVICES)",
+      "market": "REGS",
+      "close": 7.42,
+      "refPrice": 7.76,
+      "volume": 114058,
+      "value": 870744.5
+    }
+  ],
+  "trackedInstruments": [
+    {
+      "symbol": "ATB",
+      "name": "ANTIBIOTICE S.A.",
+      "market": "REGS",
+      "close": 1.862,
+      "refPrice": 1.884,
+      "volume": 41337,
+      "value": 77118.472
+    },
+    {
+      "symbol": "AQ",
+      "name": "AQUILA PART PROD COM",
+      "market": "REGS",
+      "close": 1.52,
+      "refPrice": 1.565,
+      "volume": 25876,
+      "value": 39882.39
+    },
+    {
+      "symbol": "TLV",
+      "name": "BANCA TRANSILVANIA S.A.",
+      "market": "REGS",
+      "close": 36.9,
+      "refPrice": 37.02,
+      "volume": 315302,
+      "value": 11566383.54
+    },
+    {
+      "symbol": "BRD",
+      "name": "BRD - GROUPE SOCIETE GENERALE S.A.",
+      "market": "REGS",
+      "close": 31.2,
+      "refPrice": 31.9,
+      "volume": 25726,
+      "value": 812955.2
+    },
+    {
+      "symbol": "TEL",
+      "name": "C.N.T.E.E. TRANSELECTRICA",
+      "market": "REGS",
+      "close": 99.4,
+      "refPrice": 100,
+      "volume": 2450,
+      "value": 243940.7
+    },
+    {
+      "symbol": "CFH",
+      "name": "CRIS-TIM FAMILY HOLDING",
+      "market": "REGS",
+      "close": 45,
+      "refPrice": 45.8,
+      "volume": 8881,
+      "value": 404025.5
+    },
+    {
+      "symbol": "DIGI",
+      "name": "Digi Communications N.V.",
+      "market": "REGS",
+      "close": 58.5,
+      "refPrice": 60,
+      "volume": 12788,
+      "value": 753196.7
+    },
+    {
+      "symbol": "FP",
+      "name": "FONDUL PROPRIETATEA",
+      "market": "REGS",
+      "close": 0.565,
+      "refPrice": 0.569,
+      "volume": 589130,
+      "value": 333947.618
+    },
+    {
+      "symbol": "M",
+      "name": "MedLife S.A.",
+      "market": "REGS",
+      "close": 9.56,
+      "refPrice": 9.76,
+      "volume": 103121,
+      "value": 999255.96
+    },
+    {
+      "symbol": "SNP",
+      "name": "OMV PETROM S.A.",
+      "market": "REGS",
+      "close": 1.308,
+      "refPrice": 1.321,
+      "volume": 3290736,
+      "value": 4302843.362
+    },
+    {
+      "symbol": "ONE",
+      "name": "ONE UNITED PROPERTIES",
+      "market": "REGS",
+      "close": 33.3,
+      "refPrice": 33.75,
+      "volume": 7593,
+      "value": 254010.5
+    },
+    {
+      "symbol": "PE",
+      "name": "Premier Energy PLC",
+      "market": "REGS",
+      "close": 54.2,
+      "refPrice": 55,
+      "volume": 24957,
+      "value": 1354221.2
+    },
+    {
+      "symbol": "SNN",
+      "name": "S.N. NUCLEARELECTRICA S.A.",
+      "market": "REGS",
+      "close": 59,
+      "refPrice": 59.7,
+      "volume": 14799,
+      "value": 874811.2
+    },
+    {
+      "symbol": "SNG",
+      "name": "S.N.G.N. ROMGAZ S.A.",
+      "market": "REGS",
+      "close": 17.36,
+      "refPrice": 17.6,
+      "volume": 116212,
+      "value": 2026580.98
+    },
+    {
+      "symbol": "TGN",
+      "name": "S.N.T.G.N. TRANSGAZ S.A.",
+      "market": "REGS",
+      "close": 85.5,
+      "refPrice": 86.6,
+      "volume": 7152,
+      "value": 614226.1
+    },
+    {
+      "symbol": "H2O",
+      "name": "S.P.E.E.H. HIDROELECTRICA S.A.",
+      "market": "REGS",
+      "close": 187.8,
+      "refPrice": 188.2,
+      "volume": 10953,
+      "value": 2046463.6
+    },
+    {
+      "symbol": "EL",
+      "name": "SOCIETATEA ENERGETICA ELECTRICA S.A.",
+      "market": "REGS",
+      "close": 51,
+      "refPrice": 52,
+      "volume": 52908,
+      "value": 2749830.8
+    },
+    {
+      "symbol": "SFG",
+      "name": "Sphera Franchise Group",
+      "market": "REGS",
+      "close": 32.9,
+      "refPrice": 32.1,
+      "volume": 15793,
+      "value": 506512.8
+    },
+    {
+      "symbol": "TRP",
+      "name": "TERAPLAST SA",
+      "market": "REGS",
+      "close": 0.377,
+      "refPrice": 0.3785,
+      "volume": 82671,
+      "value": 31261.436
+    },
+    {
+      "symbol": "TTS",
+      "name": "TTS (TRANSPORT TRADE SERVICES)",
+      "market": "REGS",
+      "close": 7.42,
+      "refPrice": 7.76,
+      "volume": 114058,
+      "value": 870744.5
+    },
+    {
+      "symbol": "TVBETETF",
+      "name": "ETF BET Patria-TradeVille",
+      "market": "ETF",
+      "close": 57.6,
+      "refPrice": null,
+      "volume": null,
+      "value": null,
+      "priceTimestamp": "20.11.2026 17:55:51",
+      "sourceUrl": "https://m.bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=TVBETETF"
+    }
+  ],
+  "etfSnapshot": {
+    "symbol": "TVBETETF",
+    "price": 57.6,
+    "priceTimestamp": "20.11.2026 17:55:51",
+    "sourceUrl": "https://m.bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=TVBETETF",
+    "insecureSslFallback": false
+  }
+}
