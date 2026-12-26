@@ -1,0 +1,30 @@
+{
+  "source": "BVB HistoricalTradingInfo CSV",
+  "sourceUrl": "https://bvb.ro/TradingAndStatistics/Trading/HistoricalTradingInfo.ashx?day=20261225&type=s&filetype=csv&lang=en",
+  "sourceDay": "20261225",
+  "createdAt": "2026-12-26T14:21:04.065Z",
+  "insecureSslFallback": false,
+  "rowCount": 0,
+  "betRowCount": 0,
+  "instruments": [],
+  "trackedInstruments": [
+    {
+      "symbol": "TVBETETF",
+      "name": "ETF BET Patria-TradeVille",
+      "market": "ETF",
+      "close": 59.3,
+      "refPrice": null,
+      "volume": null,
+      "value": null,
+      "priceTimestamp": "23.12.2026 17:57:21",
+      "sourceUrl": "https://m.bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=TVBETETF"
+    }
+  ],
+  "etfSnapshot": {
+    "symbol": "TVBETETF",
+    "price": 59.3,
+    "priceTimestamp": "23.12.2026 17:57:21",
+    "sourceUrl": "https://m.bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=TVBETETF",
+    "insecureSslFallback": false
+  }
+}
